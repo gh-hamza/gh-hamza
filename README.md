@@ -31,7 +31,7 @@ Privat betreibe ich eigene **Linux-Server** auf **Proxmox VE** und entwickle Anw
 | **Administration** | Proxmox VE, systemd, Bash, Paketverwaltung (apt, pacman), Fehleranalyse mit journalctl |
 | **Remote Support** | VPN, RDP, Microsoft Teams, WebEx |
 | **Datenbanken** | SQL, Datenpflege und Qualitätssicherung |
-| **Entwicklung** | Java (Paper, Gradle), TypeScript / Node.js, Python |
+| **Entwicklung** | Rust, Java (Paper, Gradle), TypeScript / Node.js, Python |
 
 <br />
 <img src="assets/headers/projekte.svg" alt="Ausgewählte Projekte" width="100%" />

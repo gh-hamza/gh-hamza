@@ -16,5 +16,5 @@
   <rect x="70" y="70" width="120" height="6" fill="#7a2332"/>
   <text x="70" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="50" font-weight="700" fill="#ffffff">Hamza</text>
   <text x="70" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#d7a7ae">IT-SUPPORT &amp; APPLICATION SUPPORT</text>
-  <text x="70" y="232" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#b5b5bb">ServiceNow  |  ITIL  |  Linux  |  Proxmox  |  SQL  |  Java</text>
+  <text x="70" y="232" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#b5b5bb">ServiceNow  |  ITIL  |  Linux  |  Proxmox  |  Rust  |  Java</text>
 </svg>
