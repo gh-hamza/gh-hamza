@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Hamza Savran, IT-Support und Application Support" width="100%" />
+<img src="assets/banner.svg" alt="Hamza, IT-Support und Application Support" width="100%" />
 
 ![Rolle](https://img.shields.io/badge/IT--Support-1st%20%2F%202nd%20Level-7A2332?style=flat-square)
 ![Standort](https://img.shields.io/badge/Standort-Magdeburg-26272B?style=flat-square)

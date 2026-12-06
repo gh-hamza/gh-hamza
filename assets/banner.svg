@@ -14,7 +14,7 @@
   <g fill="#7a2332"><circle cx="940" cy="100" r="5"/><circle cx="1060" cy="160" r="5"/><circle cx="1000" cy="220" r="5"/><circle cx="1120" cy="100" r="5"/></g>
   <g stroke="#7a2332" stroke-width="2" fill="none"><path d="M940 100L1000 220L1060 160L1120 100"/></g>
   <rect x="70" y="70" width="120" height="6" fill="#7a2332"/>
-  <text x="70" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="50" font-weight="700" fill="#ffffff">Hamza Savran</text>
+  <text x="70" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="50" font-weight="700" fill="#ffffff">Hamza</text>
   <text x="70" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#d7a7ae">IT-SUPPORT &amp; APPLICATION SUPPORT</text>
   <text x="70" y="232" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#b5b5bb">ServiceNow  |  ITIL  |  Linux  |  Proxmox  |  SQL  |  Java</text>
 </svg>
