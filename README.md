@@ -38,14 +38,14 @@ Privat betreibe ich eigene **Linux-Server** auf **Proxmox VE** und entwickle Anw
 
 | Projekt | Beschreibung | Technik |
 |:--|:--|:--|
-| [proxmox-single-ip-nat](https://github.com/Ashalinux/proxmox-single-ip-nat) | Betrieb von VMs und Containern hinter einer einzigen öffentlichen IPv4-Adresse per NAT-Bridge und Port-Forwarding | Proxmox, Netzwerk |
-| [screen-session-picker](https://github.com/Ashalinux/screen-session-picker) | Interaktives Terminal-Menü zur Verwaltung von GNU-screen-Sitzungen | Bash, Linux |
-| [skyblock-serversystem](https://github.com/Ashalinux/skyblock-serversystem) | Umfangreiches Serversystem mit Wirtschaft, Web-Panel und über 50 Funktionen in einem Plugin | Java, Javalin |
-| [paper-server-core](https://github.com/Ashalinux/paper-server-core) | Kern-Plugin für Server mit Rechteverwaltung, Chat und Anzeigen | Java |
-| [SkBridge](https://github.com/Ashalinux/SkBridge) | Schnittstelle zwischen mehreren Server-Plugins inklusive RSA-gesichertem Listener | Java |
-| [discord-radio-bot](https://github.com/Ashalinux/discord-radio-bot) | 24/7-Audiostream in einen Sprachkanal über FFmpeg | Python, FFmpeg |
-| [discord-welcome-bot](https://github.com/Ashalinux/discord-welcome-bot) | Automatische Begrüßung neuer Mitglieder mit individuellem Bild | Bot, Automatisierung |
-| [usage-scoreboard](https://github.com/Ashalinux/usage-scoreboard) | Erweiterung für ein KI-Entwicklungswerkzeug zur Anzeige der Nutzung | TypeScript |
+| [proxmox-single-ip-nat](https://github.com/gh-hamza/proxmox-single-ip-nat) | Betrieb von VMs und Containern hinter einer einzigen öffentlichen IPv4-Adresse per NAT-Bridge und Port-Forwarding | Proxmox, Netzwerk |
+| [screen-session-picker](https://github.com/gh-hamza/screen-session-picker) | Interaktives Terminal-Menü zur Verwaltung von GNU-screen-Sitzungen | Bash, Linux |
+| [skyblock-serversystem](https://github.com/gh-hamza/skyblock-serversystem) | Umfangreiches Serversystem mit Wirtschaft, Web-Panel und über 50 Funktionen in einem Plugin | Java, Javalin |
+| [paper-server-core](https://github.com/gh-hamza/paper-server-core) | Kern-Plugin für Server mit Rechteverwaltung, Chat und Anzeigen | Java |
+| [SkBridge](https://github.com/gh-hamza/SkBridge) | Schnittstelle zwischen mehreren Server-Plugins inklusive RSA-gesichertem Listener | Java |
+| [discord-radio-bot](https://github.com/gh-hamza/discord-radio-bot) | 24/7-Audiostream in einen Sprachkanal über FFmpeg | Python, FFmpeg |
+| [discord-welcome-bot](https://github.com/gh-hamza/discord-welcome-bot) | Automatische Begrüßung neuer Mitglieder mit individuellem Bild | Bot, Automatisierung |
+| [usage-scoreboard](https://github.com/gh-hamza/usage-scoreboard) | Erweiterung für ein KI-Entwicklungswerkzeug zur Anzeige der Nutzung | TypeScript |
 
 <br />
 <img src="assets/headers/arbeitsweise.svg" alt="Arbeitsweise" width="100%" />
