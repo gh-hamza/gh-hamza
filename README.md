@@ -1,9 +1,9 @@
 <img src="assets/banner.svg" alt="Hamza, IT-Support und Application Support" width="100%" />
 
-![Rolle](https://img.shields.io/badge/IT--Support-1st%20%2F%202nd%20Level-7A2332?style=flat-square)
-![Standort](https://img.shields.io/badge/Standort-Magdeburg-26272B?style=flat-square)
-![Arbeitsmodell](https://img.shields.io/badge/Remote-bevorzugt-26272B?style=flat-square)
-![Verfügbarkeit](https://img.shields.io/badge/Verfügbar-ab%20sofort-7A2332?style=flat-square)
+![Rolle](https://img.shields.io/badge/IT--Support-1st%20%2F%202nd%20Level-2D333B?style=flat-square)
+![Standort](https://img.shields.io/badge/Standort-Magdeburg-161B22?style=flat-square)
+![Arbeitsmodell](https://img.shields.io/badge/Remote-bevorzugt-161B22?style=flat-square)
+![Verfügbarkeit](https://img.shields.io/badge/Verfügbar-ab%20sofort-2D333B?style=flat-square)
 
 <br />
 <img src="assets/headers/ueber_mich.svg" alt="Über mich" width="100%" />

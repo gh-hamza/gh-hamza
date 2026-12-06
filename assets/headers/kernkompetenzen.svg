@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64">
-  <rect x="0" y="8" width="1200" height="48" rx="6" fill="#26272b"/>
-  <rect x="0" y="8" width="8" height="48" rx="2" fill="#7a2332"/>
-  <rect x="24" y="16" width="32" height="32" rx="6" fill="#7a2332"/>
+  <rect x="0" y="8" width="1200" height="48" rx="6" fill="#161b22"/>
+  <rect x="0" y="8" width="8" height="48" rx="2" fill="#444c56"/>
+  <rect x="24" y="16" width="32" height="32" rx="6" fill="#444c56"/>
   <g transform="translate(30 22) scale(.83)" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.2 4.2l2.9 2.9M16.9 16.9l2.9 2.9M1 12h4M19 12h4M4.2 19.8l2.9-2.9M16.9 7.1l2.9-2.9"/></g>
   <text x="72" y="40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3" fill="#ffffff">KERNKOMPETENZEN</text>
-  <rect x="327" y="31" width="843" height="2" fill="#7a2332" opacity=".55"/>
+  <rect x="327" y="31" width="843" height="2" fill="#444c56" opacity=".55"/>
 </svg>
